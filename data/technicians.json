@@ -3,8 +3,8 @@
     "id": "t1795439122280",
     "name": "Carlos Boligao",
     "photo": "Files/t1795439122280-1795439138685.jpg",
-    "phone": "",
-    "facebook": ""
+    "phone": "09975869241",
+    "facebook": "https://www.facebook.com/carlosmiguel.boligao"
   },
   {
     "id": "t1795474673087",
@@ -19,5 +19,12 @@
     "photo": "Files/t1795474856559-1795474865587.jpg",
     "phone": "09241056708",
     "facebook": "https://www.facebook.com/renzjay.pigar.2024"
+  },
+  {
+    "id": "t1796737086271",
+    "name": "Marjhon Montefalcon",
+    "phone": "",
+    "facebook": "",
+    "photo": "Files/t1796737086271-1796737168980.jpg"
   }
 ]
